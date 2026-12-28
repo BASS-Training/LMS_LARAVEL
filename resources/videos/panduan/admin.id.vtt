@@ -1,0 +1,84 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.700 line:90%
+Dari Dashboard, klik Kelola Kursus.
+Lalu pilih Buat Kursus Baru.
+
+00:00:05.700 --> 00:00:12.700 line:90%
+Isi Judul Kursus.
+Contoh: Dasar Keamanan Digital.
+
+00:00:12.700 --> 00:00:16.600 line:90%
+Di kolom Deskripsi, ringkas materi
+yang akan dipelajari peserta.
+
+00:00:16.600 --> 00:00:20.500 line:90%
+Isi Tujuan Pembelajaran.
+Pilih Published pada Status Publikasi.
+
+00:00:20.500 --> 00:00:25.000 line:90%
+Klik Simpan Kursus.
+Di halaman kursus, klik Tambah Pelajaran.
+
+00:00:25.000 --> 00:00:30.400 line:90%
+Isi Judul Pelajaran.
+Contoh: Melindungi Akun.
+
+00:00:30.400 --> 00:00:34.600 line:90%
+Isi Deskripsi Pelajaran jika diperlukan,
+lalu klik Simpan Pelajaran.
+
+00:00:34.600 --> 00:00:41.000 line:90%
+Klik Tambah Konten pada pelajaran.
+Isi judul dan pilih tipe Teks.
+
+00:00:41.000 --> 00:00:49.000 line:90%
+Ketik bahan bacaan di bagian Isi Konten.
+Lalu klik Buat Konten.
+
+00:00:49.000 --> 00:00:55.500 line:90%
+Klik Tambah Konten lagi.
+Isi judul video dan pilih tipe Video.
+
+00:00:55.500 --> 00:01:02.100 line:90%
+Tempel tautan YouTube di kolom URL Video.
+Lalu klik Buat Konten.
+
+00:01:02.100 --> 00:01:10.500 line:90%
+Klik Tambah Konten, isi judul panduan,
+lalu pilih tipe Dokumen.
+
+00:01:10.500 --> 00:01:16.700 line:90%
+Klik Pilih File dan pilih PDF panduan.
+Pastikan nama file muncul, lalu klik Buat Konten.
+
+00:01:16.700 --> 00:01:24.000 line:90%
+Klik Tambah Konten, isi judul konten,
+lalu pilih tipe Kuis.
+
+00:01:24.000 --> 00:01:30.500 line:90%
+Isi Judul Kuis. Di Daftar Pertanyaan,
+ketik soal di kolom Teks Pertanyaan.
+
+00:01:30.500 --> 00:01:36.400 line:90%
+Pilih tipe Benar/Salah dan kunci False.
+Ubah status kuis ke Published, lalu klik Buat Konten.
+
+00:01:36.400 --> 00:01:44.500 line:90%
+Buka daftar konten pada pelajaran.
+Periksa teks, video, dokumen, dan kuis.
+
+00:01:44.500 --> 00:01:53.500 line:90%
+Buka tab Instruktur. Centang Rani Pratama,
+lalu klik Tambahkan Instruktur.
+
+00:01:53.500 --> 00:02:00.000 line:90%
+Buka menu token kursus.
+Klik Generate Token Course.
+
+00:02:00.000 --> 00:02:04.000 line:90%
+Pilih pengaturan token, lalu klik Generate Token.
+
+00:02:04.000 --> 00:02:08.880 line:90%
+Klik ikon salin pada Token Aktif,
+lalu bagikan token kepada peserta.

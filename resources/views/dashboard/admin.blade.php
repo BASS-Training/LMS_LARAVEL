@@ -30,6 +30,7 @@
                             Kelola platform pembelajaran dengan mudah dan efisien.
                         </p>
                         <x-guide-video id="panduan-admin" title="Video Panduan Admin" :src="route('guide-videos.admin')"
+                            :subtitles="route('guide-videos.admin-subtitles')"
                             class="mt-4 min-h-11 rounded-lg border border-white/40 bg-white/10 px-4 py-2 text-white hover:bg-white/20" />
                     </div>
                     <div class="hidden sm:flex w-16 h-16 lg:w-20 lg:h-20 bg-white/20 rounded-2xl items-center justify-center flex-shrink-0">
