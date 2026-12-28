@@ -54,10 +54,18 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', LandingPageController::class)->name('welcome');
 Route::prefix('video-panduan')->name('guide-videos.')->group(function () {
     Route::get('/peserta', GuideVideoController::class)->defaults('audience', 'peserta')->name('participant');
-    Route::get('/instruktur', GuideVideoController::class)->defaults('audience', 'instruktur')
-        ->middleware(['auth', 'verified', 'can:manage own courses'])->name('instructor');
-    Route::get('/admin', GuideVideoController::class)->defaults('audience', 'admin')
-        ->middleware(['auth', 'verified', 'can:admin-only'])->name('admin');
+    Route::get('/peserta/subtitle-id.vtt', [GuideVideoController::class, 'subtitles'])
+        ->defaults('audience', 'peserta')->name('participant-subtitles');
+    Route::middleware(['auth', 'verified', 'can:manage own courses'])->group(function () {
+        Route::get('/instruktur', GuideVideoController::class)->defaults('audience', 'instruktur')->name('instructor');
+        Route::get('/instruktur/subtitle-id.vtt', [GuideVideoController::class, 'subtitles'])
+            ->defaults('audience', 'instruktur')->name('instructor-subtitles');
+    });
+    Route::middleware(['auth', 'verified', 'can:admin-only'])->group(function () {
+        Route::get('/admin', GuideVideoController::class)->defaults('audience', 'admin')->name('admin');
+        Route::get('/admin/subtitle-id.vtt', [GuideVideoController::class, 'subtitles'])
+            ->defaults('audience', 'admin')->name('admin-subtitles');
+    });
 });
 Route::get('/kebijakan-privasi', PrivacyPolicyController::class)->name('privacy-policy');
 Route::view('/customer-service', 'support.customer-service')->name('customer-service');

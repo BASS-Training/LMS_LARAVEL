@@ -42,6 +42,7 @@
                     @if (($features->showCatalogExtras() && $features->learningPathsEnabled()))<a href="{{ route('learning-paths.index') }}" class="text-sm font-semibold hover:text-bass-red {{ request()->routeIs('learning-paths.*') ? 'text-bass-red' : '' }}">Learning Path</a>@endif
                     @if (($features->showCatalogExtras() && $features->bundlesEnabled()))<a href="{{ route('bundles.index') }}" class="rounded-full px-4 py-1.5 text-sm font-bold {{ request()->routeIs('bundles.*') ? 'bg-bass-red text-white' : 'hover:text-bass-red' }}">Bundle</a>@endif
                     <a href="{{ route('welcome') }}#cara-belajar" class="text-sm font-semibold hover:text-bass-red">Cara Belajar</a>
+                    <a href="{{ route('welcome') }}#panduan-peserta" aria-haspopup="dialog" class="text-sm font-semibold hover:text-bass-red">Video Panduan</a>
                     <a href="{{ route('welcome') }}#kontak" class="text-sm font-semibold hover:text-bass-red">Kontak</a>
                 </div>
 
@@ -68,6 +69,7 @@
                     @if (($features->showCatalogExtras() && $features->learningPathsEnabled()))<a href="{{ route('learning-paths.index') }}" class="rounded-lg px-3 py-2.5 hover:bg-white">Learning Path</a>@endif
                     @if (($features->showCatalogExtras() && $features->bundlesEnabled()))<a href="{{ route('bundles.index') }}" class="rounded-lg px-3 py-2.5 text-bass-red hover:bg-white">Bundle</a>@endif
                     <a href="{{ route('welcome') }}#cara-belajar" class="rounded-lg px-3 py-2.5 hover:bg-white">Cara Belajar</a>
+                    <a href="{{ route('welcome') }}#panduan-peserta" aria-haspopup="dialog" @click="mobileOpen = false" class="rounded-lg px-3 py-2.5 hover:bg-white">Video Panduan</a>
                     <a href="{{ route('welcome') }}#kontak" class="rounded-lg px-3 py-2.5 hover:bg-white">Kontak</a>
                 </div>
                 <div class="mt-3 grid grid-cols-2 gap-2 border-t border-navy/15 pt-4">

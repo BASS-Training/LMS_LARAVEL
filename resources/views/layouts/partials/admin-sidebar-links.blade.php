@@ -9,6 +9,13 @@
             'badge' => 0,
             'icon' => 'M3 10.5 12 3l9 7.5M5 9.5V21h5v-6h4v6h5V9.5',
         ])
+        @include('layouts.partials.admin-sidebar-link', [
+            'href' => route('dashboard').'#panduan-admin',
+            'label' => 'Video Panduan',
+            'active' => false,
+            'badge' => 0,
+            'icon' => 'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-11-3.5 5 3.5-5 3.5v-7Z',
+        ])
         </div>
     </section>
 
