@@ -31,6 +31,7 @@ use App\Http\Controllers\EssaySubmissionController;
 use App\Http\Controllers\EventOrganizerController;
 use App\Http\Controllers\FileControlController;
 use App\Http\Controllers\GradebookController;
+use App\Http\Controllers\GuideVideoController;
 use App\Http\Controllers\ImageUploadController;
 use App\Http\Controllers\LandingPageController;
 use App\Http\Controllers\LearningPathController;
@@ -51,6 +52,13 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::get('/', LandingPageController::class)->name('welcome');
+Route::prefix('video-panduan')->name('guide-videos.')->group(function () {
+    Route::get('/peserta', GuideVideoController::class)->defaults('audience', 'peserta')->name('participant');
+    Route::get('/instruktur', GuideVideoController::class)->defaults('audience', 'instruktur')
+        ->middleware(['auth', 'verified', 'can:manage own courses'])->name('instructor');
+    Route::get('/admin', GuideVideoController::class)->defaults('audience', 'admin')
+        ->middleware(['auth', 'verified', 'can:admin-only'])->name('admin');
+});
 Route::get('/kebijakan-privasi', PrivacyPolicyController::class)->name('privacy-policy');
 Route::view('/customer-service', 'support.customer-service')->name('customer-service');
 
