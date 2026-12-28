@@ -14,6 +14,8 @@
             @endif
             <a href="{{ route('shop.index') }}" class="inline-flex min-h-12 items-center justify-center rounded-xl border-2 border-navy bg-white px-6 text-sm font-bold shadow-[5px_5px_0_#17243A] transition hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[2px_2px_0_#17243A]">Jelajahi Course</a>
         </div>
+        <x-guide-video id="panduan-peserta" title="Video Panduan Peserta" :src="route('guide-videos.participant')"
+            class="mt-4 min-h-11 rounded-lg px-2 text-navy hover:text-bass-red" />
         <form method="GET" action="{{ route('shop.index') }}" class="mt-8 flex max-w-xl gap-2">
             <label for="landing-search" class="sr-only">Cari course</label>
             <input id="landing-search" type="search" name="q" minlength="2" maxlength="100" placeholder="Cari course yang Anda butuhkan" class="min-h-12 min-w-0 flex-1 rounded-xl border-2 border-navy bg-white px-4 text-sm focus:border-bass-red focus:ring-bass-red">
